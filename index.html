@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WATCHSTORE — premium qo‘l soatlari internet do‘koni.">
+  <title>WATCHSTORE | Premium Watches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <nav class="navbar container">
+    <a href="#home" class="logo">WATCH<span>STORE</span><small>TIME IS YOUR LUXURY</small></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyu">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home" data-i18n="home">Bosh sahifa</a>
+      <a href="#products" data-i18n="products">Soatlar</a>
+      <a href="#about" data-i18n="about">Biz haqimizda</a>
+      <a href="#advantages" data-i18n="advantages">Afzalliklar</a>
+      <a href="#contact" data-i18n="contact">Aloqa</a>
+    </div>
+
+    <div class="nav-actions">
+      <select id="languageSelect" aria-label="Til">
+        <option value="uz">UZ</option>
+        <option value="ru">RU</option>
+        <option value="en">EN</option>
+      </select>
+      <button class="icon-btn" id="themeToggle" title="Tun / kun">☾</button>
+      <button class="icon-btn" id="wishlistToggle" title="Sevimlilar">♡ <span id="wishCount">0</span></button>
+      <button class="cart-btn" id="cartToggle">🛒 <span data-i18n="cart">Savatcha</span> <b id="cartCount">0</b></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <span class="eyebrow">✦ PREMIUM WATCH COLLECTION ✦</span>
+        <h1>Vaqtni emas,<br><span>uslubingizni</span><br>boshqaring.</h1>
+        <p>Har bir soniyada o‘ziga xos uslub. Eng sara premium soatlar kolleksiyasini biz bilan kashf eting.</p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-yellow" data-i18n="shopNow">Xarid qilish →</a>
+          <a href="#about" class="btn btn-outline" data-i18n="learnMore">Batafsil</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>20+</strong><span>Premium modellar</span></div>
+          <div><strong>100%</strong><span>Sifat kafolati</span></div>
+          <div><strong>24/7</strong><span>Qo‘llab-quvvatlash</span></div>
+        </div>
+      </div>
+      <div class="hero-watch">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000" alt="Premium wristwatch">
+        <div class="hero-label"><span>NEW COLLECTION</span><strong>TIMELESS<br>DESIGN.</strong></div>
+      </div>
+    </div>
+    <div class="hero-bottom container">
+      <span>DESIGNED FOR YOUR TIME</span>
+      <span>EST. 2026</span>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits container" id="advantages">
+    <div class="benefit"><span>✦</span><div><strong>Sifat kafolati</strong><small>Tanlangan mahsulotlar</small></div></div>
+    <div class="benefit"><span>🚚</span><div><strong>Tez yetkazish</strong><small>Qulay yetkazib berish</small></div></div>
+    <div class="benefit"><span>↺</span><div><strong>Oson qaytarish</strong><small>Qaytarish shartlari mavjud</small></div></div>
+    <div class="benefit"><span>♧</span><div><strong>24/7 yordam</strong><small>Doimiy qo‘llab-quvvatlash</small></div></div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products-section section" id="products">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">OUR COLLECTION</span>
+        <h2 data-i18n="collection">Bizning <span>kolleksiyamiz</span></h2>
+        <p>Har bir did uchun alohida tanlangan soatlar.</p>
+      </div>
+
+      <div class="shop-toolbar">
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Soat nomini qidiring...">
+        </div>
+        <select id="sortSelect" class="sort-select">
+          <option value="default">Saralash</option>
+          <option value="low">Narx: arzondan qimmatga</option>
+          <option value="high">Narx: qimmatdan arzonga</option>
+          <option value="name">Nom bo‘yicha</option>
+        </select>
+      </div>
+
+      <div class="category-list" id="categoryList">
+        <button class="category-btn active" data-category="all">Barchasi</button>
+        <button class="category-btn" data-category="men">Erkaklar</button>
+        <button class="category-btn" data-category="women">Ayollar</button>
+        <button class="category-btn" data-category="sport">Sport</button>
+        <button class="category-btn" data-category="luxury">Luxury</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+      <div class="no-products hidden" id="noProducts">Mahsulot topilmadi.</div>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="promo">
+    <div class="container promo-content">
+      <span class="eyebrow">SPECIAL COLLECTION</span>
+      <h2>YOUR TIME.<br><span>YOUR STYLE.</span></h2>
+      <p>O‘zingizga mos soatni toping va uslubingizni namoyish eting.</p>
+      <a href="#products" class="btn btn-yellow">Kolleksiyani ko‘rish →</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section section container" id="about">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=1000" alt="Luxury watch">
+      <span>WATCHSTORE / 2026</span>
+    </div>
+    <div class="about-text">
+      <span class="eyebrow">WHO WE ARE</span>
+      <h2>Vaqt — eng qimmat <span>boyligingiz.</span></h2>
+      <p>WATCHSTORE — sifat, nafislik va zamonaviy dizaynni qadrlaydiganlar uchun yaratilgan soatlar do‘koni.</p>
+      <p>Biz kundalik foydalanish uchun qulay modellardan tortib, alohida tadbirlar uchun hashamatli soatlargacha bo‘lgan kolleksiyani taklif qilamiz.</p>
+      <div class="about-numbers">
+        <div><strong>20+</strong><small>Modellar</small></div>
+        <div><strong>100%</strong><small>E'tibor va sifat</small></div>
+      </div>
+      <a href="#products" class="text-link">Mahsulotlarni ko‘rish →</a>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <div>
+        <span class="eyebrow">STAY UPDATED</span>
+        <h2>Yangiliklardan <span>xabardor bo‘ling.</span></h2>
+        <p>Yangi kolleksiyalar va maxsus takliflarni kuzatib boring.</p>
+      </div>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Email manzilingiz" required>
+        <button class="btn btn-yellow" type="submit">Obuna bo‘lish →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section section container" id="contact">
+    <div>
+      <span class="eyebrow">CONTACT US</span>
+      <h2>Biz bilan <span>bog‘laning.</span></h2>
+      <p>Savolingiz bo‘lsa, bizga yozing. Sizga yordam berishdan mamnunmiz.</p>
+      <div class="contact-info">
+        <p>📍 Toshkent shahri, O‘zbekiston</p>
+        <p>📞 +998 90 123 45 67</p>
+        <p>✉ info@watchstore.uz</p>
+        <p>◷ Dushanba – Yakshanba, 09:00–21:00</p>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="contactName" placeholder="Ismingiz" required>
+      <input type="email" id="contactEmail" placeholder="Email manzilingiz" required>
+      <textarea id="contactMessage" placeholder="Xabaringiz..." rows="5" required></textarea>
+      <button class="btn btn-yellow" type="submit">Xabar yuborish →</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#home" class="logo">WATCH<span>STORE</span><small>TIME IS YOUR LUXURY</small></a>
+    <p>© 2026 WATCHSTORE. Barcha huquqlar himoyalangan.</p>
+    <a href="#home" class="text-link">Yuqoriga ↑</a>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer" id="cartDrawer">
+  <div class="drawer-header">
+    <h2>Savatcha <span id="drawerCount">(0)</span></h2>
+    <button class="close-btn" id="closeCart">×</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Jami:</span><strong id="cartTotal">0 so‘m</strong></div>
+    <button class="btn btn-yellow full-btn" id="checkoutBtn">Buyurtma berish →</button>
+  </div>
+</aside>
+
+<!-- WISHLIST DRAWER -->
+<aside class="drawer" id="wishlistDrawer">
+  <div class="drawer-header">
+    <h2>Sevimlilar <span id="wishlistDrawerCount">(0)</span></h2>
+    <button class="close-btn" id="closeWishlist">×</button>
+  </div>
+  <div class="cart-items" id="wishlistItems"></div>
+</aside>
+
+<!-- PRODUCT MODAL -->
+<div class="modal" id="productModal">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-content product-modal-content">
+    <button class="close-btn modal-close" data-close-modal>×</button>
+    <div id="productModalBody"></div>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkoutModal">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-content checkout-content">
+    <button class="close-btn modal-close" data-close-modal>×</button>
+    <span class="eyebrow">YOUR ORDER</span>
+    <h2>Buyurtmani <span>rasmiylashtirish</span></h2>
+    <form id="checkoutForm">
+      <label>Ism va familiya</label>
+      <input type="text" id="orderName" placeholder="Ismingiz" required>
+      <label>Telefon raqami</label>
+      <input type="tel" id="orderPhone" placeholder="+998 90 123 45 67" required>
+      <label>Yetkazib berish manzili</label>
+      <textarea id="orderAddress" rows="3" placeholder="Manzilingiz" required></textarea>
+      <div class="checkout-total">
+        <span>Buyurtma summasi</span>
+        <strong id="checkoutTotal">0 so‘m</strong>
+      </div>
+      <button class="btn btn-yellow full-btn" type="submit">Buyurtmani tasdiqlash</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
